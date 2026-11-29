@@ -1,0 +1,9 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F1F5F9" />
+  <rect x="90" y="130" width="620" height="360" rx="32" fill="#1D4ED8" />
+  <rect x="140" y="180" width="200" height="140" rx="16" fill="#FDE68A" />
+  <rect x="360" y="180" width="310" height="90" rx="16" fill="#E2E8F0" />
+  <rect x="360" y="290" width="150" height="170" rx="16" fill="#A5F3FC" />
+  <rect x="530" y="290" width="140" height="170" rx="16" fill="#FECACA" />
+  <text x="120" y="520" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Business Space</text>
+</svg>
